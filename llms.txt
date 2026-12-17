@@ -1,0 +1,19 @@
+# game-account-reset-flow
+
+> A typed Python password reset workflow for game accounts with live content checks.
+
+## What this repository proves
+
+User outcome: A concrete reset decision and two-call Infrai workflow in a small Python service.
+Use case: game account recovery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.password.reset_request`
+
+Infrai capabilities used: auth.password.reset_request, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_password_reset_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
